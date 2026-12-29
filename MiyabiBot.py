@@ -45,7 +45,7 @@ client = Client(command_prefix='!', intents=intents)
 @app_commands.allowed_installs(guilds=True, users=True)
 @app_commands.allowed_contexts(guilds=True, dms=True, private_channels=True)
 async def ears(interaction: discord.Interaction):
-    x  = random.randint(1, 281)
+    x  = random.randint(1, 1000)
     mycursor.execute('SELECT BooruLink FROM Arts WHERE N = %s', (x,)) 
     BooruLink = mycursor.fetchone()[0]
     mycursor.execute('SELECT SrcLink FROM Arts WHERE N = %s', (x,))
